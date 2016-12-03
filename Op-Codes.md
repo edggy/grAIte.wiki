@@ -54,5 +54,5 @@
 * **Z** represents an Integer (..., -1, 0, 1, 2, ...)
 * **B** represents a Boolean (0/1)
 * **D** represents a Direction (-1, 0, 1, 2, 3)
-* A cost with a * is to be detrmined
+* A cost with a * is to be determined
 *  Negative costs gain energy
