@@ -46,6 +46,7 @@
 |**PT**  |Get Pheromones There      |                   |**Z**  |:x:                |      |
 |**PRH** |Remove Pheromones Here    |**Z**              |**PH** |:heavy_check_mark: |      |
 |**PRT** |Remove Pheromones There   |**Z**              |**PT** |:heavy_check_mark: |      |
+|**Q**   |A literal number          |                   |**Z**  |:x:                |      |
 |**TL**  |Turn Left                 |                   |**DH** |:heavy_check_mark: | *    |
 |**TR**  |Turn Right                |                   |**DH** |:heavy_check_mark: | *    |
 |**TT**  |Time Travel?              |**Z**              |**B**  |:heavy_check_mark: | *    |
