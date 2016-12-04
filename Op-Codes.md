@@ -10,9 +10,9 @@
 |**CLN** |Clone/Split               |**Z**              |**B**  |:heavy_check_mark: | *    |see [Cloning](Cloning)
 |**DE**  |Defend                    |                   |**EH** |:heavy_check_mark: | *    |Raises defence              
 |**DH**  |Get Direction Here?       |                   |**D**  |:x:                |      |
-|**DT**  |Get Direction There?      |                   |**D**  |:x:                |      |-1 if no agent
+|**DT**  |Get Direction There?      |                   |**D**  |:x:                |      |-1 if no ant
 |**EH**	 |Get Energy Here           |                   |**Z**  |:x:                |      |
-|**ET**	 |Get Energy There          |                   |**Z**  |:x:                |      |
+|**ET**	 |Get Energy There          |                   |**Z**  |:x:                |      |-1 if no ant
 |**FDH** |Drop Food Here            |**Z**              |**FH** |:heavy_check_mark: |**Z** |
 |**FDT** |Drop Food There           |**Z**              |**FH** |:heavy_check_mark: |**Z** |
 |**FEH** |Eat Food Here             |**Z**              |**EH** |:heavy_check_mark: |-**Z**|
