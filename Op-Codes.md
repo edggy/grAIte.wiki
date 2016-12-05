@@ -5,22 +5,22 @@
 |**ATX** |Get Abs Position X There? |                   |**Z**  |:x:                |      |
 |**AHY** |Get Abs Position Y Here?  |                   |**Z**  |:x:                |      |
 |**ATY** |Get Abs Position Y There? |                   |**Z**  |:x:                |      |
-|**AK**  |Attack                    |                   |**ET** |:heavy_check_mark: | *    |Lowers defence
-|**CHG** |Charge                    |                   |**EH** |:heavy_check_mark: | -*   |Lowers defence
-|**CLN** |Clone/Split               |**Z**              |**B**  |:heavy_check_mark: | *    |see [Cloning](Cloning)
-|**DE**  |Defend                    |                   |**EH** |:heavy_check_mark: | *    |Raises defence              
+|**AK**  |Attack                    |                   |       |:heavy_check_mark: | *    |Lowers defence
+|**CHG** |Charge                    |                   |       |:heavy_check_mark: | -*   |Lowers defence
+|**CLN** |Clone/Split               |**Z**              |       |:heavy_check_mark: | *    |see [Cloning](Cloning)
+|**DE**  |Defend                    |                   |       |:heavy_check_mark: | *    |Raises defence              
 |**DH**  |Get Direction Here?       |                   |**D**  |:x:                |      |
 |**DT**  |Get Direction There?      |                   |**D**  |:x:                |      |-1 if no ant
 |**EH**	 |Get Energy Here           |                   |**Z**  |:x:                |      |
 |**ET**	 |Get Energy There          |                   |**Z**  |:x:                |      |-1 if no ant
-|**FDH** |Drop Food Here            |**Z**              |**FH** |:heavy_check_mark: |**Z** |
-|**FDT** |Drop Food There           |**Z**              |**FH** |:heavy_check_mark: |**Z** |
-|**FEH** |Eat Food Here             |**Z**              |**EH** |:heavy_check_mark: |-**Z**|
-|**FET** |Eat Food There            |**Z**              |**EH** |:heavy_check_mark: |-**Z**|
+|**FDH** |Drop Food Here            |**Z**              |       |:heavy_check_mark: |**Z** |
+|**FDT** |Drop Food There           |**Z**              |       |:heavy_check_mark: |**Z** |
+|**FEH** |Eat Food Here             |**Z**              |       |:heavy_check_mark: |-**Z**|
+|**FET** |Eat Food There            |**Z**              |       |:heavy_check_mark: |-**Z**|
 |**FH**  |Get Food Here             |                   |**Z**  |:x:                |      |
 |**FT**  |Get Food There            |                   |**Z**  |:x:                |      |
-|**FMH** |Move Food Here            |**Z**              |**FH** |:heavy_check_mark: |      |
-|**FMT** |Move Food There           |**Z**              |**FT** |:heavy_check_mark: |      |
+|**FMH** |Move Food Here            |**Z**              |       |:heavy_check_mark: |      |
+|**FMT** |Move Food There           |**Z**              |       |:heavy_check_mark: |      |
 |**JE**  |Jump Equal                |**Z**, **Z**, **Z**|       |:heavy_check_mark: |      |
 |**JG**  |Jump Greater              |**Z**, **Z**, **Z**|       |:heavy_check_mark: |      |
 |**JL**  |Jump Less                 |**Z**, **Z**, **Z**|       |:heavy_check_mark: |      |
@@ -40,17 +40,17 @@
 |**NT**  |Get Agent Name There      |                   |**Z**  |:x:                |      |
 |**NOP** |No Op                     |                   |       |:heavy_check_mark: |      |
 |**NS**  |Set Agent Name            |**Z**              |       |:heavy_check_mark: | *    |
-|**PAH** |Add Pheromones Here       |**Z**              |**PH** |:heavy_check_mark: |      |
-|**PAT** |Add Pheromones There      |**Z**              |**PT** |:heavy_check_mark: |      |
+|**PAH** |Add Pheromones Here       |**Z**              |       |:heavy_check_mark: |      |
+|**PAT** |Add Pheromones There      |**Z**              |       |:heavy_check_mark: |      |
 |**PH**  |Get Pheromones Here       |                   |**Z**  |:x:                |      |
 |**PT**  |Get Pheromones There      |                   |**Z**  |:x:                |      |
-|**PRH** |Remove Pheromones Here    |**Z**              |**PH** |:heavy_check_mark: |      |
-|**PRT** |Remove Pheromones There   |**Z**              |**PT** |:heavy_check_mark: |      |
+|**PRH** |Remove Pheromones Here    |**Z**              |       |:heavy_check_mark: |      |
+|**PRT** |Remove Pheromones There   |**Z**              |       |:heavy_check_mark: |      |
 |**Q**   |A literal number          |                   |**Z**  |:x:                |      |
-|**TL**  |Turn Left                 |                   |**DH** |:heavy_check_mark: | *    |
-|**TR**  |Turn Right                |                   |**DH** |:heavy_check_mark: | *    |
-|**TT**  |Time Travel?              |**Z**              |**B**  |:heavy_check_mark: | *    |
-|**X**   |Move                      |                   |**B**  |:heavy_check_mark: | *    |
+|**TL**  |Turn Left                 |                   |       |:heavy_check_mark: | *    |
+|**TR**  |Turn Right                |                   |       |:heavy_check_mark: | *    |
+|**TT**  |Time Travel?              |**Z**              |       |:heavy_check_mark: | *    |
+|**X**   |Move                      |                   |       |:heavy_check_mark: | *    |
 ##Notes:
 * **Z** represents an Integer (..., -1, 0, 1, 2, ...)
 * **B** represents a Boolean (0/1)
