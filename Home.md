@@ -1,3 +1,6 @@
 Welcome to the grAIte wiki!
 
-See Op Codes for list of valid operations
+Look at [World](World) to see how the environment works
+
+See [Op Codes](Op Codes) for list of valid operations
+
