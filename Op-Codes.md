@@ -1,10 +1,10 @@
 # List of Op Codes
 |OP Code |Meaning                   |Input              |Output |Tick               |Cost  |Notes  |
 |---     |---                       |--:                |:--    |:-:                |---   |---    |
-|**AHX** |Get Abs Position X Here?  |                   |**Z**  |:x:                |      |
-|**ATX** |Get Abs Position X There? |                   |**Z**  |:x:                |      |
-|**AHY** |Get Abs Position Y Here?  |                   |**Z**  |:x:                |      |
-|**ATY** |Get Abs Position Y There? |                   |**Z**  |:x:                |      |
+|**AXH** |Get Abs Position X Here?  |                   |**Z**  |:x:                |      |
+|**AXT** |Get Abs Position X There? |                   |**Z**  |:x:                |      |
+|**AYH** |Get Abs Position Y Here?  |                   |**Z**  |:x:                |      |
+|**AYT** |Get Abs Position Y There? |                   |**Z**  |:x:                |      |
 |**AK**  |Attack                    |                   |       |:heavy_check_mark: | *    |Lowers defence
 |**CHG** |Charge                    |                   |       |:heavy_check_mark: | -*   |Lowers defence
 |**CLN** |Clone/Split               |**Z**              |       |:heavy_check_mark: | *    |see [Cloning](Cloning)
