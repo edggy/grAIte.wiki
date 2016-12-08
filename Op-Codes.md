@@ -6,8 +6,7 @@
 |**AYH** |Get Abs Position Y Here?  |                   |**Z**  |:x:                |      |
 |**AYT** |Get Abs Position Y There? |                   |**Z**  |:x:                |      |
 |**AK**  |Attack                    |                   |       |:heavy_check_mark: | *    |Lowers defence
-|**CHG** |Charge                    |                   |       |:heavy_check_mark: | -*   |Lowers defence
-|**CLN** |Clone/Split               |**Z**              |       |:heavy_check_mark: | *    |see [Cloning](Cloning)
+|**C**   |Charge                    |                   |       |:heavy_check_mark: | -*   |Lowers defence
 |**DE**  |Defend                    |                   |       |:heavy_check_mark: | *    |Raises defence              
 |**DH**  |Get Direction Here?       |                   |**D**  |:x:                |      |
 |**DT**  |Get Direction There?      |                   |**D**  |:x:                |      |-1 if no ant
@@ -47,6 +46,7 @@
 |**PRH** |Remove Pheromones Here    |**Z**              |       |:heavy_check_mark: |      |
 |**PRT** |Remove Pheromones There   |**Z**              |       |:heavy_check_mark: |      |
 |**Q**   |A literal number          |                   |**Z**  |:x:                |      |
+|**S**   |Clone/Split               |**Z**              |       |:heavy_check_mark: | *    |see [Cloning](Cloning)
 |**TL**  |Turn Left                 |                   |       |:heavy_check_mark: | *    |
 |**TR**  |Turn Right                |                   |       |:heavy_check_mark: | *    |
 |**TT**  |Time Travel?              |**Z**              |       |:heavy_check_mark: | *    |
