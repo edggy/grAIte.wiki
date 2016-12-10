@@ -8,7 +8,7 @@
 |JL EH Q100 Q-3 |Check if energy is >= 100, otherwise go back to charge
 |TL             |Turn left
 |JG ET Q0 Q-5   |Check that there is empty, i.e. 0 energy     
-|CLN MD EH Q2   |Clone into there with half of the energy
+|S MD EH Q2     |Clone into there with half of the energy
 |JU Q-7         |Restart
 
 Some things to note:
@@ -18,4 +18,4 @@ Some things to note:
 * Non-alpha characters are ignored
   * Except Q followed by an algebraic expression with '+-*/%()~^&|<>bx'
   * Example Q0b11 << 5 or Q(0x1E ** 2) % 12
-* Above code is equivalent to 'CCCJLEHQ100Q-3TLJGETQ0Q-5CLNMDEHQ2JUQ-7'
+* Above code is equivalent to 'CCCJLEHQ100Q-3TLJGETQ0Q-5SMDEHQ2JUQ-7'
