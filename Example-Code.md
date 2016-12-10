@@ -18,4 +18,4 @@ Some things to note:
 * Non-alpha characters are ignored
   * Except Q followed by an algebraic expression with '+-*/%()~^&|<>bx'
   * Example Q0b11 << 5 or Q(0x1E ** 2) % 12
-* Above code is equivalent to 'CHGCHGCHGJLEHQ100Q-1TLJGETQ0Q-3CLNMDEHQ2JUQ-5'
+* Above code is equivalent to 'CCCJLEHQ100Q-3TLJGETQ0Q-5CLNMDEHQ2JUQ-7'
