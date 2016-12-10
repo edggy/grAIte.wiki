@@ -2,9 +2,9 @@
 
 |Code           |Explanation   |
 |---            |---           |
-|CHG            |Gather energy
-|CHG            |Gather energy (lose less energy)
-|CHG            |Gather energy ([3*\<chg> - \<jl>] > 3*[\<chg> - \<jl>])
+|C              |Gather energy
+|C              |Gather energy (lose less energy)
+|C              |Gather energy ([3*\<chg> - \<jl>] > 3*[\<chg> - \<jl>])
 |JL EH Q100 Q-3 |Check if energy is >= 100, otherwise go back to charge
 |TL             |Turn left
 |JG ET Q0 Q-5   |Check that there is empty, i.e. 0 energy     
