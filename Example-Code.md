@@ -5,17 +5,18 @@
 |C              |Gather energy
 |C              |Gather energy (lose less energy)
 |C              |Gather energy ([3*\<chg> - \<jl>] > 3*[\<chg> - \<jl>])
-|JL EH Q100 Q-3 |Check if energy is >= 100, otherwise go back to charge
+|JL EH 100 -3   |Check if energy is >= 100, otherwise go back to charge
 |TL             |Turn left
-|JG ET Q0 Q-5   |Check that there is empty, i.e. 0 energy     
-|S MD EH Q2     |Clone into there with half of the energy
-|JU Q-7         |Restart
+|JG ET 0 -5     |Check that there is empty, i.e. 0 energy     
+|S MD EH 2      |Clone into there with half of the energy
+|JU -7          |Restart
 
 Some things to note:
-* Each segment starts with a tick code
-* Each segment takes 1 Tick to run
-* Jumps are relative based on segments, e.g. -5 goes back 5 segments
+* Each sentence starts with a tick code
+* Each sentence takes 1 Tick to run
+* Jumps are relative based on sentences, e.g. -5 goes back 5 sentences
 * Non-alpha characters are ignored
-  * Except Q followed by an algebraic expression with '+-*/%()~^&|<>bx'
-  * Example Q0b11 << 5 or Q(0x1E ** 2) % 12
-* Above code is equivalent to 'CCCJLEHQ100Q-3TLJGETQ0Q-5SMDEHQ2JUQ-7'
+  * Except numbers followed by an algebraic expression with '+-*/%()~^&|<>bx'
+  * Example 0b11<<5 or (14**2)%13
+  * Separate numbers must be separated by a non valid character (such as space)
+* Above code is equivalent to 'CCCJLEH100 -3TLJGET0 -5SMDEH2JU-7'
