@@ -1,17 +1,17 @@
 # List of Op Codes
 |OP Code |Meaning                   |Input              |Output |Tick               |Cost  |Notes  |
 |---     |---                       |--:                |:--    |:-:                |---   |---    |
-|**AXH** |Get Abs Position X Here?  |                   |**Z**  |:x:                |      |
-|**AXT** |Get Abs Position X There? |                   |**Z**  |:x:                |      |
-|**AYH** |Get Abs Position Y Here?  |                   |**Z**  |:x:                |      |
-|**AYT** |Get Abs Position Y There? |                   |**Z**  |:x:                |      |
+|**AXH** |Get Abs Position X Here   |                   |**Z**  |:x:                |      |
+|**AXT** |Get Abs Position X There  |                   |**Z**  |:x:                |      |
+|**AYH** |Get Abs Position Y Here   |                   |**Z**  |:x:                |      |
+|**AYT** |Get Abs Position Y There  |                   |**Z**  |:x:                |      |
 |**AK**  |Attack                    |                   |       |:heavy_check_mark: | *    |Lowers defence
 |**C**   |Charge                    |                   |       |:heavy_check_mark: | -*   |Lowers defence
 |**DE**  |Defend                    |                   |       |:heavy_check_mark: | *    |Raises defence              
-|**DH**  |Get Direction Here?       |                   |**D**  |:x:                |      |
-|**DT**  |Get Direction There?      |                   |**D**  |:x:                |      |-1 if no ant
+|**DH**  |Get Direction Here        |                   |**D**  |:x:                |      |
+|**DT**  |Get Direction There       |                   |**D**  |:x:                |      |4 if no ant
 |**EH**	 |Get Energy Here           |                   |**Z**  |:x:                |      |
-|**ET**	 |Get Energy There          |                   |**Z**  |:x:                |      |-1 if no ant
+|**ET**	 |Get Energy There          |                   |**Z**  |:x:                |      |0 if no ant
 |**FDH** |Drop Food Here            |**Z**              |       |:heavy_check_mark: |**Z** |
 |**FDT** |Drop Food There           |**Z**              |       |:heavy_check_mark: |**Z** |
 |**FEH** |Eat Food Here             |**Z**              |       |:heavy_check_mark: |-**Z**|
@@ -45,7 +45,6 @@
 |**PT**  |Get Pheromones There      |                   |**Z**  |:x:                |      |
 |**PRH** |Remove Pheromones Here    |**Z**              |       |:heavy_check_mark: |      |
 |**PRT** |Remove Pheromones There   |**Z**              |       |:heavy_check_mark: |      |
-|**Q**   |A literal number          |                   |**Z**  |:x:                |      |
 |**S**   |Clone/Split               |**Z**              |       |:heavy_check_mark: | *    |see [Cloning](Cloning)
 |**TL**  |Turn Left                 |                   |       |:heavy_check_mark: | *    |
 |**TR**  |Turn Right                |                   |       |:heavy_check_mark: | *    |
@@ -54,6 +53,6 @@
 ##Notes:
 * **Z** represents an Integer (..., -1, 0, 1, 2, ...)
 * **B** represents a Boolean (0/1)
-* **D** represents a Direction (-1, 0, 1, 2, 3)
+* **D** represents a Direction (0, 1, 2, 3, 4)
 * A cost with a * is to be determined
 *  Negative costs gain energy
