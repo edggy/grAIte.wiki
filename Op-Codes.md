@@ -34,11 +34,11 @@
 |**MM**  |Math Multiply             |**Z**, **Z**       |**Z**  |:x:                |      |
 |**MR**  |Math Remainder            |**Z**, **Z**       |**Z**  |:x:                |      |
 |**MS**  |Math Subtract             |**Z**, **Z**       |**Z**  |:x:                |      |
-|**MX**  |Math Random               |**Z**, **Z**       |**Z**  |:x:                |      |
-|**NH**  |Get Agent Name Here       |                   |**Z**  |:x:                |      |
-|**NT**  |Get Agent Name There      |                   |**Z**  |:x:                |      |
+|**MX**  |Math Random               |**Z**, **Z**       |**Z**  |:x:                |      | Deterministic
+|**NH**  |Get Actor Name Here       |                   |**Z**  |:x:                |      |
+|**NT**  |Get Actor Name There      |                   |**Z**  |:x:                |      |
 |**NOP** |No Op                     |                   |       |:heavy_check_mark: |      |
-|**NS**  |Set Agent Name            |**Z**              |       |:heavy_check_mark: | *    |
+|**NS**  |Set Actor Name            |**Z**              |       |:heavy_check_mark: | *    |
 |**PAH** |Add Pheromones Here       |**Z**              |       |:heavy_check_mark: |      |
 |**PAT** |Add Pheromones There      |**Z**              |       |:heavy_check_mark: |      |
 |**PH**  |Get Pheromones Here       |                   |**Z**  |:x:                |      |
